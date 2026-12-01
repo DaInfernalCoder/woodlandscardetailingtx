@@ -1,27 +1,48 @@
 # Woodlands Mobile Car Detailing TX
+> Mobile car detailing for The Woodlands, Texas: interior detailing, exterior hand washes and headlight polishing at your condo garage, office lot or driveway.
 
-> Appointment-based mobile car detailing in The Woodlands, Texas.
-
-## Primary pages
-- [Homepage](https://woodlandscardetailingtx.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://woodlandscardetailingtx.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://woodlandscardetailingtx.shop/#local-detailing): How mobile detailing works in The Woodlands.
-
-## Verified business facts
+## Business facts
 - Business name: Woodlands Mobile Car Detailing TX
-- Primary service area: The Woodlands, Texas
+- Address: 1020 Lake Front Cir, The Woodlands, TX 77380
 - Telephone: +1 346-598-4441
-- Service: Appointment-based mobile car detailing
+- Service area: Town Center, Grogan's Mill, Hughes Landing and the rest of The Woodlands area, Texas
+- Rates (Dec 2026): Basic Detail $200 (interior), Premium Detail $250 (interior, steam and extraction), Exterior Wash add-on $50
 - Booking: https://woodlandscardetailingtx.shop/scheduling
-- Google review profile: https://g.page/r/Cd0gHiqz69LZEBM/review
+- Google reviews: https://g.page/r/Cd0gHiqz69LZEBM/review
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
+## Core pages
+- [Home](https://woodlandscardetailingtx.shop/)
 - [Services](https://woodlandscardetailingtx.shop/services/)
 - [Interior Car Detailing](https://woodlandscardetailingtx.shop/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://woodlandscardetailingtx.shop/services/exterior-car-detailing/)
 - [Mobile Car Wash](https://woodlandscardetailingtx.shop/services/mobile-car-wash/)
 - [Headlight Restoration & Polishing](https://woodlandscardetailingtx.shop/services/headlight-restoration/)
-- [About](https://woodlandscardetailingtx.shop/about/)
-- [Contact](https://woodlandscardetailingtx.shop/contact/)
-<!-- SEO-NEXT:END -->
+- [Locations](https://woodlandscardetailingtx.shop/locations/)
+- [FAQ](https://woodlandscardetailingtx.shop/faq/)
+- [Reviews](https://woodlandscardetailingtx.shop/reviews/)
+- [Gallery](https://woodlandscardetailingtx.shop/gallery/)
+- [About](https://woodlandscardetailingtx.shop/about/) and [Contact](https://woodlandscardetailingtx.shop/contact/)
+
+## Areas
+- [Town Center](https://woodlandscardetailingtx.shop/locations/town-center-tx/)
+- [Grogan's Mill](https://woodlandscardetailingtx.shop/locations/grogans-mill-tx/)
+- [Hughes Landing](https://woodlandscardetailingtx.shop/locations/hughes-landing-tx/)
+
+## Services by area
+- [Interior Car Detailing in Town Center](https://woodlandscardetailingtx.shop/locations/town-center-tx/interior-car-detailing-town-center/)
+- [Exterior Car Detailing in Town Center](https://woodlandscardetailingtx.shop/locations/town-center-tx/exterior-car-detailing-town-center/)
+- [Mobile Car Wash in Town Center](https://woodlandscardetailingtx.shop/locations/town-center-tx/mobile-car-wash-town-center/)
+- [Headlight Restoration & Polishing in Town Center](https://woodlandscardetailingtx.shop/locations/town-center-tx/headlight-restoration-town-center/)
+- [Interior Car Detailing in Grogan's Mill](https://woodlandscardetailingtx.shop/locations/grogans-mill-tx/interior-car-detailing-grogans-mill/)
+- [Exterior Car Detailing in Grogan's Mill](https://woodlandscardetailingtx.shop/locations/grogans-mill-tx/exterior-car-detailing-grogans-mill/)
+- [Mobile Car Wash in Grogan's Mill](https://woodlandscardetailingtx.shop/locations/grogans-mill-tx/mobile-car-wash-grogans-mill/)
+- [Headlight Restoration & Polishing in Grogan's Mill](https://woodlandscardetailingtx.shop/locations/grogans-mill-tx/headlight-restoration-grogans-mill/)
+- [Interior Car Detailing in Hughes Landing](https://woodlandscardetailingtx.shop/locations/hughes-landing-tx/interior-car-detailing-hughes-landing/)
+- [Exterior Car Detailing in Hughes Landing](https://woodlandscardetailingtx.shop/locations/hughes-landing-tx/exterior-car-detailing-hughes-landing/)
+- [Mobile Car Wash in Hughes Landing](https://woodlandscardetailingtx.shop/locations/hughes-landing-tx/mobile-car-wash-hughes-landing/)
+- [Headlight Restoration & Polishing in Hughes Landing](https://woodlandscardetailingtx.shop/locations/hughes-landing-tx/headlight-restoration-hughes-landing/)
+
+## Guides
+- [Can you get a car detailed in a condo garage?](https://woodlandscardetailingtx.shop/blog/detailing-in-a-condo-garage-the-woodlands/): Condo garage car detailing in The Woodlands, TX: what works without a driveway, what to ask your building and how a mobile visit is planned.
+- [Swirl marks on dark paint: causes and cures](https://woodlandscardetailingtx.shop/blog/swirl-marks-and-dark-paint-the-woodlands/): Why dark paint shows swirl marks, what causes them and how careful hand washing in The Woodlands, TX helps avoid adding more.
+- [Your first mobile detail: what to expect](https://woodlandscardetailingtx.shop/blog/first-time-mobile-detail-what-to-expect-the-woodlands/): What to expect from your first mobile car detail in The Woodlands, TX: booking, preparation, the visit itself and the final inspection.

@@ -1,5 +1,46 @@
 {
-  "config": {},
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      },
+      {
+        "source": "/assets/(.*)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.woodlandscardetailingtx.shop",
@@ -32,35 +73,48 @@
   ],
   "files": [
     "/about/index.html",
-    "/assets/fonts/archivo-black.ttf",
-    "/assets/fonts/ibm-plex-mono-500.ttf",
-    "/assets/fonts/ibm-plex-mono-600.ttf",
-    "/assets/fonts/manrope-400.ttf",
-    "/assets/fonts/manrope-500.ttf",
-    "/assets/fonts/manrope-600.ttf",
-    "/assets/fonts/manrope-700.ttf",
+    "/assets/favicon.svg",
+    "/assets/img/black-luxury-car-foam-wash-the-woodlands-tx.webp",
+    "/assets/img/detailer-wiping-windshield-glass-the-woodlands-tx.webp",
+    "/assets/img/headlight-lens-foam-closeup-the-woodlands-tx.webp",
+    "/assets/img/orbital-polisher-white-panel-the-woodlands-tx.webp",
+    "/assets/img/sports-car-cockpit-interior-detail-the-woodlands-tx.webp",
+    "/assets/img/wheel-cleaner-spray-alloy-rim-the-woodlands-tx.webp",
     "/assets/logo.png",
-    "/assets/photos/hand-wash.webp",
-    "/assets/photos/hero-chrome-detail.webp",
-    "/assets/photos/interior-care.webp",
-    "/assets/photos/panel-reflection.webp",
-    "/assets/photos/wheel-rinse.webp",
+    "/blog/detailing-in-a-condo-garage-the-woodlands/index.html",
+    "/blog/first-time-mobile-detail-what-to-expect-the-woodlands/index.html",
+    "/blog/index.html",
+    "/blog/swirl-marks-and-dark-paint-the-woodlands/index.html",
     "/contact/index.html",
-    "/favicon.png",
+    "/faq/index.html",
+    "/fe864a07e4e2601048f9f0cad68cabc5.txt",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
-    "/portfolio-components.css",
-    "/portfolio-components.js",
+    "/locations/grogans-mill-tx/exterior-car-detailing-grogans-mill/index.html",
+    "/locations/grogans-mill-tx/headlight-restoration-grogans-mill/index.html",
+    "/locations/grogans-mill-tx/index.html",
+    "/locations/grogans-mill-tx/interior-car-detailing-grogans-mill/index.html",
+    "/locations/grogans-mill-tx/mobile-car-wash-grogans-mill/index.html",
+    "/locations/hughes-landing-tx/exterior-car-detailing-hughes-landing/index.html",
+    "/locations/hughes-landing-tx/headlight-restoration-hughes-landing/index.html",
+    "/locations/hughes-landing-tx/index.html",
+    "/locations/hughes-landing-tx/interior-car-detailing-hughes-landing/index.html",
+    "/locations/hughes-landing-tx/mobile-car-wash-hughes-landing/index.html",
+    "/locations/index.html",
+    "/locations/town-center-tx/exterior-car-detailing-town-center/index.html",
+    "/locations/town-center-tx/headlight-restoration-town-center/index.html",
+    "/locations/town-center-tx/index.html",
+    "/locations/town-center-tx/interior-car-detailing-town-center/index.html",
+    "/locations/town-center-tx/mobile-car-wash-town-center/index.html",
+    "/reviews/index.html",
     "/robots.txt",
-    "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
-    "/site.webmanifest",
-    "/sitemap.xml",
-    "/styles.css"
+    "/site.css",
+    "/sitemap.xml"
   ]
 }
